@@ -1,0 +1,18 @@
+{
+  "info": {
+    "_postman_id": "caa45717-87d2-4363-91d0-7d5798dbc285",
+    "name": "JSONPlaceholder-API-Testing",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "23311155"
+  },
+  "item": [
+    {
+      "name": "Get single post by ID",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
