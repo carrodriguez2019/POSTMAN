@@ -62,18 +62,18 @@ Los codigos de estado HTTP son respuestas estandarizadas del servidor que indica
 **Captura de Pantalla del Request:**
 
 Aquí se muestra el request:
-![Respuesta](screenshoots/get.png)
+![Respuesta](screenshots/get.png)
 
 **Captura de Pantalla del Response:**
 
 Aquí se muestra la respuesta exitosa (200 OK) de la API:
 
-![Respuesta](screenshoots/body.png)
+![Respuesta](screenshots/body.png)
 
 **Flujo de Comunicación de la API**
 
 Para este proyecto, el flujo de datos sigue el modelo estándar de petición-respuesta HTTP:
 
-![Diagrama de flujo de la API](screenshoots/flujo-api.png)
+![Diagrama de flujo de la API](screenshots/flujo-api.png)
 
 ---
