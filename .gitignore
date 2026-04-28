@@ -1,0 +1,6 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Postman locals (si llegas a usar entornos locales)
+*.postman_dump
